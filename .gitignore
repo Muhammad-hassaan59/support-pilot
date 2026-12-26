@@ -1,0 +1,33 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Conda
+conda-meta/
+
+# Local database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Uploaded customer documents
+data/uploads/
+
+# ChromaDB vector database
+data/chroma_db/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

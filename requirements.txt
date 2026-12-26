@@ -1,0 +1,43 @@
+# =========================================================
+# SupportPilot - Python Dependencies
+# Python 3.11+
+# Install: python -m pip install -r requirements.txt
+# =========================================================
+
+# -------------------------
+# Backend API
+# -------------------------
+fastapi
+uvicorn[standard]
+python-multipart
+
+# -------------------------
+# Frontend
+# -------------------------
+streamlit
+requests
+
+# -------------------------
+# RAG: Embeddings & Vector Database
+# -------------------------
+sentence-transformers
+chromadb==1.5.9
+numpy
+
+# -------------------------
+# Document Processing
+# -------------------------
+PyMuPDF
+python-docx==1.2.0
+
+# -------------------------
+# LLM: Groq Cloud API
+# -------------------------
+groq
+python-dotenv
+
+# -------------------------
+# Authentication & Security
+# -------------------------
+bcrypt
+python-jose[cryptography]
